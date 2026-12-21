@@ -1,0 +1,22 @@
+{
+  "company_name": "Sample Company",
+  "department": "Engineering",
+  "industry": "Software Development",
+  "estimated_revenue": "Not estimated in offline fixture",
+  "scale_tier": "mid-market",
+  "competitors": [
+    {
+      "name": "Acme Systems",
+      "rank": 1,
+      "rationale": "Sample closest-scale peer",
+      "strong_departments": ["Engineering", "Data & Analytics"]
+    },
+    {
+      "name": "Globex Analytics",
+      "rank": 2,
+      "rationale": "Sample adjacent-segment peer",
+      "strong_departments": ["Data & Analytics"]
+    }
+  ],
+  "sources": []
+}

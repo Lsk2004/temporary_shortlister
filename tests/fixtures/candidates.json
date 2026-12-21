@@ -1,0 +1,73 @@
+{
+  "output": [
+    {
+      "profileUrl": "https://www.linkedin.com/in/sample-engineer-1/",
+      "fullName": "Aarav Sharma",
+      "headline": "Senior Software Engineer | Python, AWS",
+      "about": "Backend engineer building cloud services.",
+      "currentPosition": "Senior Software Engineer",
+      "currentCompany": "Acme Systems",
+      "experience": [
+        {
+          "title": "Senior Software Engineer",
+          "companyName": "Acme Systems",
+          "startDate": {"year": 2021, "month": 3},
+          "endDate": "Present",
+          "isCurrent": true
+        },
+        {
+          "title": "Software Engineer",
+          "companyName": "Northstar Labs",
+          "startDate": {"year": 2018, "month": 6},
+          "endDate": {"year": 2021, "month": 2}
+        }
+      ],
+      "education": [
+        {
+          "schoolName": "Indian Institute of Technology Bombay",
+          "degreeName": "Bachelor of Technology",
+          "startDate": {"year": 2014},
+          "endDate": {"year": 2018}
+        }
+      ],
+      "skills": ["Python", "AWS", "PostgreSQL", "Kubernetes"],
+      "location": "Bengaluru, India",
+      "industry": "Software Development",
+      "totalExperienceYears": 8,
+      "duration": "3 yrs 2 mos",
+      "openToWork": true,
+      "email": "aarav@example.invalid"
+    },
+    {
+      "profileUrl": "https://www.linkedin.com/in/sample-analyst-2/",
+      "fullName": "Maya Iyer",
+      "headline": "Data Analyst | SQL and Python",
+      "about": "Analytics professional focused on product metrics.",
+      "currentPosition": "Data Analyst",
+      "currentCompany": "Globex Analytics",
+      "experience": [
+        {
+          "title": "Data Analyst",
+          "companyName": "Globex Analytics",
+          "startDate": {"year": 2022, "month": 1},
+          "endDate": "Present",
+          "isCurrent": true
+        }
+      ],
+      "education": [
+        {
+          "schoolName": "Manipal Institute of Technology (MIT)",
+          "degreeName": "Bachelor of Engineering",
+          "startDate": {"year": 2017},
+          "endDate": {"year": 2021}
+        }
+      ],
+      "skills": ["SQL", "Python", "Tableau"],
+      "location": "Pune, India",
+      "industry": "Information Technology",
+      "totalExperienceYears": 4,
+      "duration": "2 yrs 1 mo",
+      "openToWork": false
+    }
+  ]
+}
